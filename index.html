@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="SiamBuildStore - ร้านขายวัสดุก่อสร้างออนไลน์ คุณภาพดี ราคายุติธรรม จัดส่งทั่วประเทศ">
+    <title>SiamBuildStore - วัสดุก่อสร้างคุณภาพ ส่งถึงหน้างาน</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🏗️</span>
+                <span class="logo-text">SiamBuildStore</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">หน้าแรก</a></li>
+                <li><a href="#products">สินค้า</a></li>
+                <li><a href="#about">เกี่ยวกับเรา</a></li>
+                <li><a href="#services">บริการ</a></li>
+                <li><a href="#contact">ติดต่อ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-outline">เข้าสู่ระบบ</a>
+                <a href="#contact" class="btn btn-primary">สั่งซื้อสินค้า</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/warehouse_bg_1768203026224.png" alt="Warehouse Background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">🏆 ร้านวัสดุก่อสร้างอันดับ 1</span>
+                <h1>วัสดุก่อสร้างคุณภาพ<br><span class="highlight">ส่งถึงหน้างาน</span></h1>
+                <p>เราคัดสรรวัสดุก่อสร้างคุณภาพสูง พร้อมบริการจัดส่งทั่วประเทศไทย<br>ราคายุติธรรม มีของพร้อมส่งตลอด</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary btn-lg">ดูสินค้าทั้งหมด</a>
+                    <a href="#contact" class="btn btn-outline btn-lg">ติดต่อเรา</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">ปีประสบการณ์</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5,000+</span>
+                        <span class="stat-label">ลูกค้าไว้วางใจ</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">สินค้าคุณภาพ</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero_construction_1768203007685.png" alt="Construction Materials">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-cards">
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>จัดส่งฟรี</h3>
+                    <p>ส่งฟรีทั่วประเทศ เมื่อสั่งซื้อขั้นต่ำ 5,000 บาท</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>สินค้าคุณภาพ</h3>
+                    <p>คัดสรรจากแบรนด์ชั้นนำ รับประกันคุณภาพ</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>ราคายุติธรรม</h3>
+                    <p>ราคาโรงงาน ไม่ผ่านคนกลาง ประหยัดกว่า</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📞</div>
+                    <h3>บริการ 24/7</h3>
+                    <p>ทีมงานพร้อมให้คำปรึกษาตลอดเวลา</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">สินค้าของเรา</span>
+                <h2>สินค้าขายดี</h2>
+                <p>วัสดุก่อสร้างคุณภาพสูง พร้อมจัดส่งถึงหน้างาน</p>
+            </div>
+            <div class="product-categories">
+                <button class="category-btn active" data-category="all">ทั้งหมด</button>
+                <button class="category-btn" data-category="cement">ปูนซีเมนต์</button>
+                <button class="category-btn" data-category="steel">เหล็ก</button>
+                <button class="category-btn" data-category="brick">อิฐ</button>
+                <button class="category-btn" data-category="wood">ไม้</button>
+            </div>
+            <div class="product-grid">
+                <div class="product-card" data-category="cement">
+                    <div class="product-image">
+                        <img src="images/product_cement_1768203043974.png" alt="Portland Cement">
+                        <span class="product-badge">ขายดี</span>
+                        <div class="product-actions">
+                            <button class="action-btn">❤️</button>
+                            <button class="action-btn">🛒</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ปูนซีเมนต์</span>
+                        <h3>ปูนซีเมนต์ปอร์ตแลนด์</h3>
+                        <p>ปูนซีเมนต์คุณภาพสูง เหมาะสำหรับงานก่อสร้างทั่วไป</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price">฿125</span>
+                                <span class="unit">/ ถุง 50 กก.</span>
+                            </div>
+                            <button class="btn btn-primary btn-sm">สั่งซื้อ</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="steel">
+                    <div class="product-image">
+                        <img src="images/product_steel_1768203062723.png" alt="Steel Bars">
+                        <span class="product-badge hot">ลดราคา</span>
+                        <div class="product-actions">
+                            <button class="action-btn">❤️</button>
+                            <button class="action-btn">🛒</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">เหล็ก</span>
+                        <h3>เหล็กเส้นข้ออ้อย</h3>
+                        <p>เหล็กเส้นมาตรฐาน มอก. สำหรับงานโครงสร้าง</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price">฿890</span>
+                                <span class="unit">/ มัด</span>
+                            </div>
+                            <button class="btn btn-primary btn-sm">สั่งซื้อ</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="brick">
+                    <div class="product-image">
+                        <img src="images/product_brick_1768203078676.png" alt="Red Bricks">
+                        <div class="product-actions">
+                            <button class="action-btn">❤️</button>
+                            <button class="action-btn">🛒</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">อิฐ</span>
+                        <h3>อิฐมอญ</h3>
+                        <p>อิฐดินเผาคุณภาพ แข็งแรง ทนทาน</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price">฿2.50</span>
+                                <span class="unit">/ ก้อน</span>
+                            </div>
+                            <button class="btn btn-primary btn-sm">สั่งซื้อ</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card" data-category="wood">
+                    <div class="product-image">
+                        <img src="images/product_wood_1768203098253.png" alt="Timber">
+                        <span class="product-badge new">ใหม่</span>
+                        <div class="product-actions">
+                            <button class="action-btn">❤️</button>
+                            <button class="action-btn">🛒</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ไม้</span>
+                        <h3>ไม้แปรรูป</h3>
+                        <p>ไม้คุณภาพสูง ผ่านการอบแห้ง ไม่บิดงอ</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="price">฿350</span>
+                                <span class="unit">/ ท่อน</span>
+                            </div>
+                            <button class="btn btn-primary btn-sm">สั่งซื้อ</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="#" class="btn btn-outline btn-lg">ดูสินค้าทั้งหมด →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <span class="section-badge">เกี่ยวกับเรา</span>
+                <h2>SiamBuildStore<br>ผู้นำด้านวัสดุก่อสร้าง</h2>
+                <p>ด้วยประสบการณ์กว่า 10 ปี ในวงการวัสดุก่อสร้าง เราพร้อมให้บริการลูกค้าด้วยสินค้าคุณภาพสูง ราคายุติธรรม
+                    และบริการที่เป็นเลิศ</p>
+                <ul class="about-list">
+                    <li><span class="check">✓</span> สินค้าคุณภาพมาตรฐาน มอก.</li>
+                    <li><span class="check">✓</span> ราคาโรงงาน ถูกกว่าท้องตลาด</li>
+                    <li><span class="check">✓</span> จัดส่งฟรีทั่วประเทศ</li>
+                    <li><span class="check">✓</span> ทีมงานมืออาชีพ ให้คำปรึกษา</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary btn-lg">ติดต่อเรา</a>
+            </div>
+            <div class="about-image">
+                <div class="about-img-wrapper">
+                    <img src="images/warehouse_bg_1768203026224.png" alt="Our Warehouse">
+                </div>
+                <div class="about-badge">
+                    <span class="badge-number">10+</span>
+                    <span class="badge-text">ปีประสบการณ์</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">บริการของเรา</span>
+                <h2>บริการครบวงจร</h2>
+                <p>เราพร้อมดูแลทุกความต้องการด้านวัสดุก่อสร้างของคุณ</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📦</div>
+                    <h3>จำหน่ายวัสดุก่อสร้าง</h3>
+                    <p>วัสดุก่อสร้างครบวงจร ปูน หิน ทราย เหล็ก อิฐ ไม้ และอื่นๆ</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚛</div>
+                    <h3>บริการจัดส่ง</h3>
+                    <p>ส่งถึงหน้างานทั่วประเทศ ด้วยรถบรรทุกขนาดใหญ่</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💬</div>
+                    <h3>ให้คำปรึกษา</h3>
+                    <p>ทีมผู้เชี่ยวชาญพร้อมให้คำแนะนำด้านวัสดุก่อสร้าง</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💳</div>
+                    <h3>สินเชื่อวัสดุ</h3>
+                    <p>บริการสินเชื่อสำหรับผู้รับเหมาและบริษัทก่อสร้าง</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">รีวิวลูกค้า</span>
+                <h2>ลูกค้าพูดถึงเรา</h2>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"สินค้าคุณภาพดีมาก ราคายุติธรรม ส่งตรงเวลา ประทับใจมากครับ จะกลับมาซื้ออีกแน่นอน"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ส</div>
+                        <div class="author-info">
+                            <h4>สมชาย ก่อสร้าง</h4>
+                            <span>ผู้รับเหมาก่อสร้าง</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"ใช้บริการมาหลายปี ไม่เคยผิดหวัง พนักงานบริการดี ให้คำแนะนำเรื่องวัสดุได้ดีมาก"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ว</div>
+                        <div class="author-info">
+                            <h4>วิภาวี สร้างบ้าน</h4>
+                            <span>เจ้าของบ้าน</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"ราคาถูกกว่าที่อื่น สินค้าครบ ส่งเร็ว ทำให้งานก่อสร้างไม่สะดุด ขอบคุณมากครับ"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">พ</div>
+                        <div class="author-info">
+                            <h4>พงศ์ศักดิ์ บิวเดอร์</h4>
+                            <span>บริษัทรับเหมา</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-badge">ติดต่อเรา</span>
+                    <h2>พร้อมให้บริการ<br>ตลอด 24 ชั่วโมง</h2>
+                    <p>ติดต่อสอบถามราคา สั่งซื้อสินค้า หรือขอคำปรึกษาได้ตลอดเวลา</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <h4>ที่อยู่</h4>
+                                <p>123 ถ.วัสดุก่อสร้าง แขวงบางนา เขตบางนา กรุงเทพฯ 10260</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <h4>โทรศัพท์</h4>
+                                <p>02-XXX-XXXX, 08X-XXX-XXXX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <h4>อีเมล</h4>
+                                <p>contact@siambuildstore.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🕐</span>
+                            <div>
+                                <h4>เวลาทำการ</h4>
+                                <p>จันทร์ - เสาร์: 07:00 - 18:00 น.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>ขอใบเสนอราคา</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="ชื่อ-นามสกุล" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="อีเมล" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" placeholder="เบอร์โทรศัพท์" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <select id="product">
+                                <option value="">เลือกประเภทสินค้า</option>
+                                <option value="cement">ปูนซีเมนต์</option>
+                                <option value="steel">เหล็ก</option>
+                                <option value="brick">อิฐ</option>
+                                <option value="wood">ไม้</option>
+                                <option value="other">อื่นๆ</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4"
+                                placeholder="รายละเอียดเพิ่มเติม (ระบุจำนวน/ขนาด)"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-block">ส่งข้อความ</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🏗️</span>
+                        <span class="logo-text">SiamBuildStore</span>
+                    </a>
+                    <p>ร้านขายวัสดุก่อสร้างออนไลน์ คุณภาพดี ราคายุติธรรม จัดส่งทั่วประเทศ</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🎵</a>
+                        <a href="#" class="social-link">💬</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>หมวดสินค้า</h4>
+                    <ul>
+                        <li><a href="#">ปูนซีเมนต์</a></li>
+                        <li><a href="#">เหล็ก</a></li>
+                        <li><a href="#">อิฐ</a></li>
+                        <li><a href="#">ไม้</a></li>
+                        <li><a href="#">หินทราย</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>บริการ</h4>
+                    <ul>
+                        <li><a href="#">จัดส่งสินค้า</a></li>
+                        <li><a href="#">สินเชื่อวัสดุ</a></li>
+                        <li><a href="#">ให้คำปรึกษา</a></li>
+                        <li><a href="#">โปรโมชั่น</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>ช่วยเหลือ</h4>
+                    <ul>
+                        <li><a href="#">วิธีสั่งซื้อ</a></li>
+                        <li><a href="#">การชำระเงิน</a></li>
+                        <li><a href="#">นโยบายคืนสินค้า</a></li>
+                        <li><a href="#">คำถามที่พบบ่อย</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SiamBuildStore. สงวนลิขสิทธิ์ทุกประการ</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
